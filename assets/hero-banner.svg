@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Manthan Kadhare — Applied AI Engineer and Gen AI Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1221"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="82%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="15%" cy="10%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.5"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.45"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="336" rx="20"/>
+    </clipPath>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="340" fill="url(#bgGrad)"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+    <rect width="1200" height="340" fill="url(#glowCyan)"/>
+    <rect width="1200" height="340" fill="url(#glowIndigo)"/>
+
+    <!-- Neural Network Constellation (Right Side) -->
+    <g stroke-linecap="round">
+      <!-- Layer 1 -> Layer 2 -->
+      <line x1="820" y1="80" x2="940" y2="62" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.2"/>
+      <line x1="820" y1="80" x2="940" y2="138" stroke="#6366F1" stroke-opacity="0.22" stroke-width="1.2"/>
+      <line x1="820" y1="158" x2="940" y2="62" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1.1"/>
+      <line x1="820" y1="158" x2="940" y2="138" stroke="#38BDF8" stroke-opacity="0.30" stroke-width="1.4"/>
+      <line x1="820" y1="158" x2="940" y2="218" stroke="#818CF8" stroke-opacity="0.22" stroke-width="1.2"/>
+      <line x1="820" y1="236" x2="940" y2="138" stroke="#34D399" stroke-opacity="0.20" stroke-width="1.2"/>
+      <line x1="820" y1="236" x2="940" y2="218" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.3"/>
+      <!-- Layer 2 -> Layer 3 -->
+      <line x1="940" y1="62" x2="1065" y2="100" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.3"/>
+      <line x1="940" y1="62" x2="1065" y2="180" stroke="#818CF8" stroke-opacity="0.18" stroke-width="1.1"/>
+      <line x1="940" y1="138" x2="1065" y2="100" stroke="#818CF8" stroke-opacity="0.32" stroke-width="1.5"/>
+      <line x1="940" y1="138" x2="1065" y2="180" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.5"/>
+      <line x1="940" y1="218" x2="1065" y2="100" stroke="#34D399" stroke-opacity="0.16" stroke-width="1.1"/>
+      <line x1="940" y1="218" x2="1065" y2="180" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.4"/>
+      <!-- Layer 3 -> Output -->
+      <line x1="1065" y1="100" x2="1142" y2="140" stroke="#38BDF8" stroke-opacity="0.40" stroke-width="1.6"/>
+      <line x1="1065" y1="180" x2="1142" y2="140" stroke="#34D399" stroke-opacity="0.40" stroke-width="1.6"/>
+
+      <!-- Animated signal pulses -->
+      <circle r="3" fill="#38BDF8" filter="url(#softGlow)">
+        <animateMotion dur="2.6s" repeatCount="indefinite" path="M820,80 L940,138 L1065,100 L1142,140"/>
+      </circle>
+      <circle r="2.8" fill="#34D399" filter="url(#softGlow)">
+        <animateMotion dur="3.1s" repeatCount="indefinite" begin="0.8s" path="M820,236 L940,218 L1065,180 L1142,140"/>
+      </circle>
+      <circle r="2.6" fill="#A78BFA" filter="url(#softGlow)">
+        <animateMotion dur="2.2s" repeatCount="indefinite" begin="1.4s" path="M820,158 L940,62 L1065,100 L1142,140"/>
+      </circle>
+      <circle r="2.4" fill="#38BDF8" filter="url(#softGlow)">
+        <animateMotion dur="2.9s" repeatCount="indefinite" begin="0.3s" path="M820,158 L940,138 L1065,180 L1142,140"/>
+      </circle>
+
+      <!-- Nodes -->
+      <g fill="#0F172A" stroke-width="2">
+        <!-- L1 -->
+        <circle cx="820" cy="80" r="7" stroke="#38BDF8"/>
+        <circle cx="820" cy="158" r="8" stroke="#818CF8"/>
+        <circle cx="820" cy="236" r="7" stroke="#34D399"/>
+        <!-- L2 -->
+        <circle cx="940" cy="62" r="8" stroke="#38BDF8"/>
+        <circle cx="940" cy="138" r="10" stroke="#818CF8"/>
+        <circle cx="940" cy="218" r="8" stroke="#34D399"/>
+        <!-- L3 -->
+        <circle cx="1065" cy="100" r="9" stroke="#38BDF8"/>
+        <circle cx="1065" cy="180" r="9" stroke="#34D399"/>
+        <!-- Output -->
+        <circle cx="1142" cy="140" r="13" fill="#0B192C" stroke="#38BDF8" stroke-width="2.4">
+          <animate attributeName="r" values="12;15;12" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+      <circle cx="1142" cy="140" r="5" fill="#34D399"/>
+
+      <!-- Tiny neural layer labels -->
+      <text x="820" y="274" text-anchor="middle" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" letter-spacing="1">INPUT</text>
+      <text x="940" y="274" text-anchor="middle" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" letter-spacing="1">LLM</text>
+      <text x="1065" y="274" text-anchor="middle" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" letter-spacing="1">AGENT</text>
+      <text x="1142" y="274" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" letter-spacing="1">SHIP</text>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(56, 44)">
+      <rect width="342" height="30" rx="15" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1.2"/>
+      <circle cx="18" cy="15" r="4.5" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="19.5" fill="#CBD5E1" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">OPEN TO APPLIED AI / GEN AI ROLES</text>
+    </g>
+
+    <!-- Main Heading -->
+    <text x="56" y="138" fill="#F8FAFC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5">Manthan Kadhare</text>
+
+    <!-- Gradient Role Line -->
+    <text x="56" y="182" fill="url(#accentText)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="-0.2">Applied AI Engineer  ·  Gen AI Engineer</text>
+
+    <!-- Subtitle -->
+    <text x="56" y="218" fill="#94A3B8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="16" font-weight="400">Building LLM-powered applications, agentic workflows &amp; full-stack intelligent products.</text>
+
+    <!-- Divider line -->
+    <line x1="56" y1="252" x2="755" y2="252" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Bottom Telemetry Metrics Strip -->
+    <g transform="translate(56, 270)" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">
+      <g>
+        <rect width="128" height="40" rx="8" fill="#0F172A" stroke="#1E293B"/>
+        <text x="14" y="17" fill="#38BDF8" font-size="13" font-weight="700">9.38 / 10</text>
+        <text x="14" y="31" fill="#64748B" font-size="9.5" letter-spacing="0.6">B.E. CE CGPA</text>
+      </g>
+      <g transform="translate(142, 0)">
+        <rect width="144" height="40" rx="8" fill="#0F172A" stroke="#1E293B"/>
+        <text x="14" y="17" fill="#A78BFA" font-size="13" font-weight="700">ANTHROPIC</text>
+        <text x="14" y="31" fill="#64748B" font-size="9.5" letter-spacing="0.6">AI FLUENCY CERT</text>
+      </g>
+      <g transform="translate(300, 0)">
+        <rect width="142" height="40" rx="8" fill="#0F172A" stroke="#1E293B"/>
+        <text x="14" y="17" fill="#34D399" font-size="13" font-weight="700">IIT MADRAS</text>
+        <text x="14" y="31" fill="#64748B" font-size="9.5" letter-spacing="0.6">NPTEL ELITE</text>
+      </g>
+      <g transform="translate(456, 0)">
+        <rect width="114" height="40" rx="8" fill="#0F172A" stroke="#1E293B"/>
+        <text x="14" y="17" fill="#FBBF24" font-size="13" font-weight="700">SIH · 2x</text>
+        <text x="14" y="31" fill="#64748B" font-size="9.5" letter-spacing="0.6">HACKATHONS</text>
+      </g>
+      <g transform="translate(584, 0)">
+        <rect width="115" height="40" rx="8" fill="#0F172A" stroke="#1E293B"/>
+        <text x="14" y="17" fill="#38BDF8" font-size="13" font-weight="700">46 TESTS</text>
+        <text x="14" y="31" fill="#64748B" font-size="9.5" letter-spacing="0.6">PYTEST + E2E</text>
+      </g>
+    </g>
+
+    <!-- Bottom corner location tag -->
+    <text x="1144" y="310" text-anchor="end" fill="#475569" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">GUJARAT, INDIA · 2023–2027</text>
+
+    <!-- Crisp Outer Border -->
+    <rect x="2" y="2" width="1196" height="336" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  </g>
+</svg>
