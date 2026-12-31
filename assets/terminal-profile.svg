@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 326" width="1200" height="326" role="img" aria-label="Manthan Kadhare developer profile terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#080C14"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="322" rx="16" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.4"/>
+
+  <!-- Title Bar -->
+  <path d="M2 18 a16 16 0 0 1 16 -16 h1164 a16 16 0 0 1 16 16 v28 h-1196 z" fill="#111827"/>
+  <line x1="2" y1="46" x2="1198" y2="46" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="28" cy="24" r="6" fill="#EF4444"/>
+  <circle cx="50" cy="24" r="6" fill="#F59E0B"/>
+  <circle cx="72" cy="24" r="6" fill="#10B981"/>
+  <text x="600" y="29" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">manthan@applied-ai-lab  —  engineer_profile.py  (Python 3.12)</text>
+  <text x="1172" y="29" text-anchor="end" fill="#34D399" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">● READY</text>
+
+  <!-- Code Content -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5">
+    <text x="36" y="78" fill="#64748B">01</text>
+    <text x="72" y="78"><tspan fill="#C084FC" font-weight="700">class</tspan><tspan fill="#38BDF8" font-weight="700"> ManthanKadhare</tspan><tspan fill="#94A3B8">:</tspan></text>
+
+    <text x="36" y="106" fill="#64748B">02</text>
+    <text x="96" y="106"><tspan fill="#E2E8F0">role</tspan><tspan fill="#94A3B8">         = </tspan><tspan fill="#34D399">"Applied AI Engineer &amp; Gen AI Engineer"</tspan></text>
+
+    <text x="36" y="134" fill="#64748B">03</text>
+    <text x="96" y="134"><tspan fill="#E2E8F0">education</tspan><tspan fill="#94A3B8">    = </tspan><tspan fill="#34D399">"B.E. Computer Engineering (2023–2027) · CGPA 9.38/10.00"</tspan></text>
+
+    <text x="36" y="162" fill="#64748B">04</text>
+    <text x="96" y="162"><tspan fill="#E2E8F0">institute</tspan><tspan fill="#94A3B8">    = </tspan><tspan fill="#34D399">"Shroff S. R. Rotary Institute of Sustainable Technology"</tspan></text>
+
+    <text x="36" y="190" fill="#64748B">05</text>
+    <text x="96" y="190"><tspan fill="#E2E8F0">experience</tspan><tspan fill="#94A3B8">   = </tspan><tspan fill="#34D399">"Data Analytics Trainee Intern @ Cybersecurity Umbrella, Surat"</tspan></text>
+
+    <text x="36" y="218" fill="#64748B">06</text>
+    <text x="96" y="218"><tspan fill="#E2E8F0">focus</tspan><tspan fill="#94A3B8">        = [</tspan><tspan fill="#FBBF24">"LLMs"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FBBF24">"AI API Integration"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FBBF24">"Prompt Engineering"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FBBF24">"Agentic AI"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FBBF24">"Data Science"</tspan><tspan fill="#94A3B8">]</tspan></text>
+
+    <text x="36" y="246" fill="#64748B">07</text>
+    <text x="96" y="246"><tspan fill="#E2E8F0">highlights</tspan><tspan fill="#94A3B8">   = [</tspan><tspan fill="#38BDF8">"Anthropic AI Fluency"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#38BDF8">"IIT Madras NPTEL Elite"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#38BDF8">"SIH Participant"</tspan><tspan fill="#94A3B8">]</tspan></text>
+
+    <text x="36" y="274" fill="#64748B">08</text>
+    <text x="96" y="274"><tspan fill="#E2E8F0">status</tspan><tspan fill="#94A3B8">       = </tspan><tspan fill="#34D399">"Shipping practical AI products &amp; seeking AI/GenAI internships"</tspan></text>
+
+    <!-- Prompt line with blinking cursor -->
+    <text x="36" y="304" fill="#64748B">09</text>
+    <text x="72" y="304"><tspan fill="#38BDF8">❯ </tspan><tspan fill="#CBD5E1">python3 ship_ai.py --mode=production --quality=tested</tspan></text>
+    <rect x="560" y="290" width="9" height="17" fill="#38BDF8" rx="1">
+      <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
