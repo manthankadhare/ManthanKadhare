@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 246" width="1200" height="246" role="img" aria-label="Technical Skills Bento Matrix">
+  <rect x="2" y="2" width="1196" height="242" rx="16" fill="#070B14" stroke="#1E293B" stroke-width="1.3"/>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+    <!-- Row 1 -->
+    <!-- Card 1: AI / GenAI -->
+    <g transform="translate(20, 20)">
+      <rect width="374" height="96" rx="12" fill="#0F172A" stroke="#1E293B"/>
+      <rect width="4" height="96" rx="2" fill="#38BDF8"/>
+      <text x="20" y="28" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1">01 · AI &amp; GEN AI</text>
+      <text x="20" y="54" fill="#F1F5F9" font-size="13.5" font-weight="600">AI API Integration  ·  Prompt Engineering</text>
+      <text x="20" y="76" fill="#94A3B8" font-size="11.2">OpenRouter · Agentic AI · MediaPipe · AI Analysis</text>
+    </g>
+
+    <!-- Card 2: Programming & Querying -->
+    <g transform="translate(413, 20)">
+      <rect width="374" height="96" rx="12" fill="#0F172A" stroke="#1E293B"/>
+      <rect width="4" height="96" rx="2" fill="#818CF8"/>
+      <text x="20" y="28" fill="#818CF8" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1">02 · PROGRAMMING &amp; QUERYING</text>
+      <text x="20" y="54" fill="#F1F5F9" font-size="13.5" font-weight="600">Python  ·  JavaScript  ·  TypeScript  ·  SQL</text>
+      <text x="20" y="76" fill="#94A3B8" font-size="11.2">Problem Solving · OOP · REST APIs · Automation</text>
+    </g>
+
+    <!-- Card 3: Web & Backend -->
+    <g transform="translate(806, 20)">
+      <rect width="374" height="96" rx="12" fill="#0F172A" stroke="#1E293B"/>
+      <rect width="4" height="96" rx="2" fill="#22D3EE"/>
+      <text x="20" y="28" fill="#22D3EE" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1">03 · WEB &amp; BACKEND</text>
+      <text x="20" y="54" fill="#F1F5F9" font-size="13.5" font-weight="600">Flask  ·  Node.js  ·  Express.js  ·  React.js</text>
+      <text x="20" y="76" fill="#94A3B8" font-size="11.2">HTML5 · CSS3 · Bootstrap 5 · Tailwind · Three.js</text>
+    </g>
+
+    <!-- Row 2 -->
+    <!-- Card 4: Data & BI -->
+    <g transform="translate(20, 130)">
+      <rect width="374" height="96" rx="12" fill="#0F172A" stroke="#1E293B"/>
+      <rect width="4" height="96" rx="2" fill="#34D399"/>
+      <text x="20" y="28" fill="#34D399" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1">04 · DATA ANALYTICS &amp; BI</text>
+      <text x="20" y="54" fill="#F1F5F9" font-size="13.5" font-weight="600">Pandas  ·  NumPy  ·  Data Cleaning  ·  EDA</text>
+      <text x="20" y="76" fill="#94A3B8" font-size="11.2">Matplotlib · Seaborn · Power BI · DAX · Excel</text>
+    </g>
+
+    <!-- Card 5: Databases -->
+    <g transform="translate(413, 130)">
+      <rect width="374" height="96" rx="12" fill="#0F172A" stroke="#1E293B"/>
+      <rect width="4" height="96" rx="2" fill="#FBBF24"/>
+      <text x="20" y="28" fill="#FBBF24" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1">05 · DATABASES &amp; ORM</text>
+      <text x="20" y="54" fill="#F1F5F9" font-size="13.5" font-weight="600">PostgreSQL  ·  MySQL  ·  SQL Server</text>
+      <text x="20" y="76" fill="#94A3B8" font-size="11.2">SQLite · SQLAlchemy ORM · Schema Design · ACID</text>
+    </g>
+
+    <!-- Card 6: Testing & DevOps -->
+    <g transform="translate(806, 130)">
+      <rect width="374" height="96" rx="12" fill="#0F172A" stroke="#1E293B"/>
+      <rect width="4" height="96" rx="2" fill="#A78BFA"/>
+      <text x="20" y="28" fill="#A78BFA" font-family="ui-monospace,monospace" font-size="11" font-weight="700" letter-spacing="1">06 · TESTING, TOOLS &amp; CLOUD</text>
+      <text x="20" y="54" fill="#F1F5F9" font-size="13.5" font-weight="600">Pytest  ·  Playwright  ·  Git  ·  GitHub</text>
+      <text x="20" y="76" fill="#94A3B8" font-size="11.2">Jupyter · Colab · VS Code · Vercel · Render · Netlify</text>
+    </g>
+  </g>
+</svg>
