@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="How I Build Applied AI Systems Pipeline">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0C1425"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="lineFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="glowP" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="181" rx="16" fill="url(#pipeBg)" stroke="#1E293B" stroke-width="1.3"/>
+
+  <!-- Header -->
+  <text x="32" y="34" fill="#64748B" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">HOW I ENGINEER APPLIED AI SYSTEMS  //  END-TO-END WORKFLOW</text>
+
+  <!-- Connecting line behind boxes -->
+  <line x1="125" y1="104" x2="1075" y2="104" stroke="url(#lineFlow)" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle r="4" fill="#38BDF8" filter="url(#glowP)">
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M125,104 L1075,104"/>
+  </circle>
+  <circle r="3.5" fill="#34D399" filter="url(#glowP)">
+    <animateMotion dur="4.2s" repeatCount="indefinite" begin="2.1s" path="M125,104 L1075,104"/>
+  </circle>
+
+  <!-- Stage Cards -->
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif">
+    <!-- 01 -->
+    <g transform="translate(28, 56)">
+      <rect width="206" height="98" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect width="206" height="3" rx="1.5" fill="#38BDF8"/>
+      <text x="16" y="28" fill="#38BDF8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">01 · DATA &amp; EDA</text>
+      <text x="16" y="52" fill="#F1F5F9" font-size="14.5" font-weight="700">Clean &amp; Model</text>
+      <text x="16" y="72" fill="#94A3B8" font-size="11.5">Python · Pandas · SQL</text>
+      <text x="16" y="87" fill="#64748B" font-size="11">PostgreSQL · Power BI</text>
+    </g>
+
+    <!-- 02 -->
+    <g transform="translate(262, 56)">
+      <rect width="206" height="98" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect width="206" height="3" rx="1.5" fill="#818CF8"/>
+      <text x="16" y="28" fill="#818CF8" font-family="ui-monospace,monospace" font-size="11" font-weight="700">02 · GEN AI LAYER</text>
+      <text x="16" y="52" fill="#F1F5F9" font-size="14.5" font-weight="700">Prompts &amp; LLMs</text>
+      <text x="16" y="72" fill="#94A3B8" font-size="11.5">OpenRouter · Agentic AI</text>
+      <text x="16" y="87" fill="#64748B" font-size="11">Prompt Engineering</text>
+    </g>
+
+    <!-- 03 -->
+    <g transform="translate(496, 56)">
+      <rect width="206" height="98" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect width="206" height="3" rx="1.5" fill="#A78BFA"/>
+      <text x="16" y="28" fill="#A78BFA" font-family="ui-monospace,monospace" font-size="11" font-weight="700">03 · BACKEND API</text>
+      <text x="16" y="52" fill="#F1F5F9" font-size="14.5" font-weight="700">Secure Proxy</text>
+      <text x="16" y="72" fill="#94A3B8" font-size="11.5">Node.js · Express · Flask</text>
+      <text x="16" y="87" fill="#64748B" font-size="11">RBAC · REST APIs</text>
+    </g>
+
+    <!-- 04 -->
+    <g transform="translate(730, 56)">
+      <rect width="206" height="98" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect width="206" height="3" rx="1.5" fill="#22D3EE"/>
+      <text x="16" y="28" fill="#22D3EE" font-family="ui-monospace,monospace" font-size="11" font-weight="700">04 · INTERFACE</text>
+      <text x="16" y="52" fill="#F1F5F9" font-size="14.5" font-weight="700">Modern Web UI</text>
+      <text x="16" y="72" fill="#94A3B8" font-size="11.5">React · TypeScript · CSS</text>
+      <text x="16" y="87" fill="#64748B" font-size="11">Three.js · MediaPipe</text>
+    </g>
+
+    <!-- 05 -->
+    <g transform="translate(964, 56)">
+      <rect width="206" height="98" rx="12" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <rect width="206" height="3" rx="1.5" fill="#34D399"/>
+      <text x="16" y="28" fill="#34D399" font-family="ui-monospace,monospace" font-size="11" font-weight="700">05 · TEST &amp; SHIP</text>
+      <text x="16" y="52" fill="#F1F5F9" font-size="14.5" font-weight="700">QA &amp; Cloud</text>
+      <text x="16" y="72" fill="#94A3B8" font-size="11.5">Pytest · Playwright E2E</text>
+      <text x="16" y="87" fill="#64748B" font-size="11">Vercel · Render · Netlify</text>
+    </g>
+  </g>
+</svg>
