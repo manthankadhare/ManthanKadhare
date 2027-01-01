@@ -1,173 +1,192 @@
-<!-- HERO BANNER: Custom Animated Applied AI Neural Interface -->
+<!--
+  MANTHAN KADHARE | GitHub Profile
+  Visual direction: midnight navy + electric sky + neural indigo/violet
+  Built with GitHub-compatible Markdown, HTML & self-hosted SVG overview.
+-->
+
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Manthan Kadhare — Applied AI Engineer & Gen AI Engineer" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=7&color=0:38BDF8,50:818CF8,100:C084FC" width="100%" alt="Accent bar"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=215&color=0:0A0F1E,52:1A1F4D,100:312E81&text=MANTHAN%20KADHARE&fontColor=F8FAFC&fontSize=50&fontAlignY=38&desc=APPLIED%20AI%20ENGINEER%20%7C%20GEN%20AI%20ENGINEER&descColor=A5B4FC&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Manthan Kadhare banner"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=760&height=44&lines=Building+practical+AI+apps%2C+not+just+demos;LLM+APIs+%7C+Agentic+Workflows+%7C+Full-Stack+Web;Python+%C2%B7+Node.js+%C2%B7+SQL+%C2%B7+Automated+Testing" alt="Rotating tagline"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/manthankadhare/"><img src="https://img.shields.io/badge/LINKEDIN-0A0F1E?style=for-the-badge&logo=linkedin&logoColor=A5B4FC" alt="LinkedIn"/></a>&nbsp;<a href="mailto:manthankadhare@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0A0F1E?style=for-the-badge&logo=gmail&logoColor=A5B4FC" alt="Email"/></a>&nbsp;<a href="https://github.com/manthankadhare?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-0A0F1E?style=for-the-badge&logo=github&logoColor=A5B4FC" alt="Repositories"/></a>&nbsp;<a href="https://pariksha-vinyas.vercel.app"><img src="https://img.shields.io/badge/FEATURED_LIVE-0A0F1E?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Featured Live App"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=manthankadhare&label=PROFILE%20VIEWS&color=4F46E5&style=flat-square" alt="Profile views"/>
+
 </div>
 
-<br />
+---
 
-<!-- QUICK ACTION BAR -->
-<div align="center">
-  <a href="https://www.linkedin.com/in/manthankadhare/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:manthankadhare@gmail.com"><img src="https://img.shields.io/badge/Email_Me-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>&nbsp;<a href="https://github.com/manthankadhare?tab=repositories"><img src="https://img.shields.io/badge/Explore_Repos-0F172A?style=for-the-badge&logo=github&logoColor=34D399" alt="Repositories" /></a>&nbsp;<img src="https://img.shields.io/badge/CGPA-9.38%20%2F%2010.00-0F172A?style=for-the-badge&logo=googlescholar&logoColor=FBBF24" alt="CGPA 9.38/10" />&nbsp;<img src="https://img.shields.io/badge/Status-Open%20to%20AI%20Roles-059669?style=for-the-badge" alt="Open to AI Roles" />
-</div>
+## `PROFILE`
 
-<br />
+I'm **Manthan Kadhare**, a final-year Computer Engineering student at Shroff S. R. Rotary Institute of Sustainable Technology (**CGPA 9.38 / 10.00**) focused on **Applied AI** and **Generative AI**.
 
-<!-- TERMINAL PROFILE CARD -->
-<div align="center">
-  <img src="./assets/terminal-profile.svg" alt="engineer_profile.py terminal" width="100%" />
-</div>
+I enjoy taking an idea from data and prompt design all the way to a working, deployed web app — wiring LLM APIs to secure backends, building clean interfaces, and verifying behavior with automated tests.
 
-<br />
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-<br />
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Currently focused on</strong><br/><br/>
+      LLM API integration &amp; prompt engineering<br/>
+      Agentic AI workflows &amp; automation<br/>
+      Python, Flask &amp; Node.js backend systems<br/>
+      Data analytics, SQL &amp; Power BI
+    </td>
+    <td width="50%" valign="top">
+      <strong>How I like to build</strong><br/><br/>
+      Keep API keys &amp; logic safe on the server<br/>
+      Write clean, testable code (Pytest &amp; Playwright)<br/>
+      Start with real data before picking a model<br/>
+      Ship working products, then iterate
+    </td>
+  </tr>
+</table>
 
-<!-- END-TO-END AI ENGINEERING WORKFLOW -->
-<div align="center">
-  <img src="./assets/ai-pipeline.svg" alt="How I Engineer Applied AI Systems" width="100%" />
-</div>
+---
 
-<br />
+## `TECH STACK`
 
-## `01 //` Featured AI & Engineering Systems
+<table align="center">
+  <tr>
+    <th align="center">CATEGORY</th>
+    <th align="center">TECHNOLOGIES</th>
+  </tr>
+  <tr>
+    <td align="center"><strong>Languages &amp; Query</strong></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=python,js,ts,html,css&theme=dark" alt="Python, JavaScript, TypeScript, HTML, CSS"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Web &amp; Backend</strong></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=flask,nodejs,express,react,tailwind,bootstrap&theme=dark" alt="Flask, Node.js, Express, React, Tailwind, Bootstrap"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Databases</strong></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="PostgreSQL, MySQL, SQLite"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Tools &amp; Platforms</strong></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,netlify&theme=dark" alt="Git, GitHub, VS Code, Vercel, Netlify"/>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_API_Integration-1E2949?style=flat-square&logo=openai&logoColor=38BDF8" alt="AI API Integration"/>&nbsp;<img src="https://img.shields.io/badge/OpenRouter-1E2949?style=flat-square&logoColor=818CF8" alt="OpenRouter"/>&nbsp;<img src="https://img.shields.io/badge/Pandas-1E2949?style=flat-square&logo=pandas&logoColor=C084FC" alt="Pandas"/>&nbsp;<img src="https://img.shields.io/badge/NumPy-1E2949?style=flat-square&logo=numpy&logoColor=38BDF8" alt="NumPy"/>&nbsp;<img src="https://img.shields.io/badge/Power_BI-1E2949?style=flat-square&logo=powerbi&logoColor=FBBF24" alt="Power BI"/>&nbsp;<img src="https://img.shields.io/badge/SQL_Server-1E2949?style=flat-square&logo=microsoftsqlserver&logoColor=A5B4FC" alt="SQL Server"/>&nbsp;<img src="https://img.shields.io/badge/Pytest-1E2949?style=flat-square&logo=pytest&logoColor=34D399" alt="Pytest"/>&nbsp;<img src="https://img.shields.io/badge/Playwright-1E2949?style=flat-square&logo=playwright&logoColor=34D399" alt="Playwright"/>
+</p>
+
+<p align="center">
+  <sub>Core stack used across live web, AI, analytics, and automated testing projects.</sub>
+</p>
+
+---
+
+## `SELECTED WORK`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧭 AI Career Compass</h3>
-      <p><b>AI-Powered Career Guidance Platform</b> &bull; <sub>Oct 2026</sub></p>
-      <p>Generates personalized career recommendations, skill-gap analyses, and learning roadmaps based on education, skills, interests, and goals via a Node.js/Express AI API backend.</p>
-      <p><code>JavaScript</code> <code>Node.js</code> <code>Express.js</code> <code>AI API</code></p>
-      <p>
-        <a href="https://ai-career-compass1.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-059669?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/manthankadhare/ai-career-compass"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-      </p>
+      <h3>AI Career Compass</h3>
+      <p>Generates personalized career recommendations, skill-gap analysis, and learning roadmaps based on a user's education, skills, and goals.</p>
+      <p><strong>Stack</strong><br/>JavaScript · Node.js · Express · AI API</p>
+      <p><a href="https://ai-career-compass1.onrender.com">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/manthankadhare/ai-career-compass">Source Code ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 CodeSense AI</h3>
-      <p><b>AI-Powered Code Analysis Platform</b> &bull; <sub>Mar 2026</sub></p>
-      <p>Interactive full-stack code analyzer delivering instant explanations, bug detection, optimization tips, and refactoring guidance with a secure OpenRouter API proxy backend.</p>
-      <p><code>JavaScript</code> <code>Node.js</code> <code>Express.js</code> <code>OpenRouter API</code></p>
-      <p>
-        <a href="https://codesense-ai-1-foyz.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-059669?style=flat-square&logo=render&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/manthankadhare/CodeSense-AI"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-      </p>
+      <h3>CodeSense AI</h3>
+      <p>Interactive AI code analyzer for explanations, bug detection, and refactoring tips. Proxies OpenRouter calls through Express so keys stay secure.</p>
+      <p><strong>Stack</strong><br/>JavaScript · Node.js · Express · OpenRouter API</p>
+      <p><a href="https://codesense-ai-1-foyz.onrender.com/">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/manthankadhare/CodeSense-AI">Source Code ↗</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏛️ ParikshaVinyas</h3>
-      <p><b>Smart Exam Hall &amp; Seat Allocation System</b> &bull; <sub>Full-Stack + STQA</sub></p>
-      <p>Enterprise exam scheduling and deterministic seat allocation platform with RBAC portals, atomic transactions, ReportLab PDF charts, and <b>46 passing automated tests</b>.</p>
-      <p><code>Python</code> <code>Flask</code> <code>SQLAlchemy</code> <code>Pytest</code> <code>Playwright</code></p>
-      <p>
-        <a href="https://pariksha-vinyas.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/manthankadhare/ParikshaVinyas"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-      </p>
+      <h3>ParikshaVinyas</h3>
+      <p>Exam hall and seat allocation system featuring sequential, seeded-random &amp; mixed-course seating, ReportLab PDFs, RBAC portals, and 46 automated tests.</p>
+      <p><strong>Stack</strong><br/>Python · Flask · SQLAlchemy · Pytest · Playwright</p>
+      <p><a href="https://pariksha-vinyas.vercel.app">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/manthankadhare/ParikshaVinyas">Source Code ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤝 AgariyaCare AI</h3>
-      <p><b>Agentic AI Social-Impact Platform</b> &bull; <sub>Healthcare &amp; Safety</sub></p>
-      <p>Agentic AI platform built for Agariya salt pan workers — combining healthcare outreach, worker safety monitoring, welfare scheme matching, and salt price discovery.</p>
-      <p><code>TypeScript</code> <code>Agentic&#8209;AI</code> <code>Healthcare</code></p>
-      <p>
-        <a href="https://github.com/manthankadhare/AgariyaCare-AI"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-      </p>
+      <h3>AgariyaCare AI</h3>
+      <p>Agentic AI platform for Agariya salt pan workers — covering healthcare outreach, worker safety monitoring, welfare scheme matching, and price discovery.</p>
+      <p><strong>Stack</strong><br/>TypeScript · Agentic AI · Full-Stack</p>
+      <p><a href="https://github.com/manthankadhare/AgariyaCare-AI">Source Code ↗</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>✨ 3D Gesture Particle Studio</h3>
-      <p><b>Real-Time Computer Vision Visualization</b> &bull; <sub>60 FPS WebGL</sub></p>
-      <p>Webcam hand-gesture controlled 3D particle morphing (15,000+ particles) using MediaPipe Hands landmark math and Three.js BufferGeometry directly in the browser.</p>
-      <p><code>Three.js</code> <code>MediaPipe</code> <code>WebGL</code> <code>JavaScript</code></p>
-      <p>
-        <a href="https://gesture-controlled-3d-particle-syst.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/manthankadhare/Gesture-Controlled-3D-Particle-System"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-      </p>
+      <h3>Gesture 3D Particle System</h3>
+      <p>Webcam hand-tracking experiment using MediaPipe Hands landmark math and Three.js to morph 15,000+ particles in real time at 60 FPS.</p>
+      <p><strong>Stack</strong><br/>Three.js · MediaPipe · WebGL · JavaScript</p>
+      <p><a href="https://gesture-controlled-3d-particle-syst.vercel.app">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/manthankadhare/Gesture-Controlled-3D-Particle-System">Source Code ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔒 SecureQuiz Pro</h3>
-      <p><b>Anti-Cheat Online Assessment Platform</b> &bull; <sub>React + TypeScript</sub></p>
-      <p>Role-based quiz platform featuring tab-switch detection, shortcut blocking, college-domain authentication, live 60-min timer, analytics, and CSV export.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>Vite</code></p>
-      <p>
-        <a href="https://famous-pixie-dbb352.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Live Demo" /></a>
-        <a href="https://github.com/manthankadhare/Secure-Quiz-Application"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" /></a>
-      </p>
+      <h3>SecureQuiz Pro</h3>
+      <p>Anti-cheat online quiz app with college-domain login, countdown timer, tab-switch detection, shortcut blocking, and CSV exports for teachers.</p>
+      <p><strong>Stack</strong><br/>React · TypeScript · Tailwind CSS · Vite</p>
+      <p><a href="https://famous-pixie-dbb352.netlify.app/">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/manthankadhare/Secure-Quiz-Application">Source Code ↗</a></p>
     </td>
   </tr>
 </table>
 
 <details>
-<summary><b>📊 Data Analytics, BI &amp; More Projects</b></summary>
-<br />
+<summary><strong>More projects &amp; data analytics work</strong></summary>
+<br/>
 
-- **Hospital Patient Lifetime Data Management & Analytics System** *(Jul 2026)* — Designed a relational healthcare dataset, performed data cleaning/validation, and conducted EDA on patient trends, disease patterns & utilization (`Python · Pandas · NumPy · SQL · Excel`).
-- **Interactive Business Intelligence & Data Analytics Dashboard** *(Jun 2026)* — Built an interactive Power BI KPI dashboard with Power Query ETL transformations and custom DAX measures (`Power BI · Power Query · DAX · SQL · Excel`).
-- **[NotesApp](https://github.com/manthankadhare/NotesApp)** — Responsive notes web app with live search, dark/light mode & download ([Live](https://notes-app-delta-lake.vercel.app)).
-- **[PDF to Word Converter](https://github.com/manthankadhare/pdf-to-word-convertor)** — Python utility to convert `.pdf` documents into editable `.docx` files.
-- **[Data Cleaning Excel Project](https://github.com/manthankadhare/Data-Cleaning-Excel-Project)** — Ecommerce sales dataset cleaning & preparation workflow.
+- **Hospital Patient Lifetime Data Management &amp; Analytics System** *(Jul 2026)* — Relational healthcare dataset with cleaning, validation, and EDA on patient trends and utilization (`Python · Pandas · NumPy · SQL · Excel`).
+- **Interactive BI &amp; Data Analytics Dashboard** *(Jun 2026)* — Power BI dashboard with Power Query ETL transformations and custom DAX KPIs (`Power BI · Power Query · DAX · SQL · Excel`).
+- **[NotesApp](https://github.com/manthankadhare/NotesApp)** — Responsive notes app with search, dark/light mode, and file export ([Live ↗](https://notes-app-delta-lake.vercel.app)).
+- **[PDF to Word Converter](https://github.com/manthankadhare/pdf-to-word-convertor)** — Python utility to convert `.pdf` documents into `.docx`.
+- **[Data Cleaning Excel Project](https://github.com/manthankadhare/Data-Cleaning-Excel-Project)** — Ecommerce sales dataset cleaning workflow in Excel.
 
 </details>
 
-<br />
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-<br />
+---
 
-## `02 //` Technical Arsenal
+## `EXPERIENCE & HIGHLIGHTS`
+
+- **Data Analytics Internship** — Trainee Intern at **Cybersecurity Umbrella, Surat, Gujarat** *(Jun – Jul 2026)*: cleaned and validated structured datasets with Python, Pandas, and Excel, analyzed trends, and built visual reports.
+- **Academics** — B.E. in Computer Engineering, Shroff S. R. Rotary Institute of Sustainable Technology *(2023 – 2027)* with **9.38 / 10.00 CGPA**.
+- **AI &amp; Data Certifications** — **AI Fluency: Framework &amp; Foundations** (Anthropic, Mar 2026) · **Python for Data Science — Elite** (NPTEL, IIT Madras, Feb 2026) · **Basics of Data Analytics** (Physics Wallah &amp; Microsoft, Apr 2026).
+- **Analytics &amp; SQL** — **Power BI Micro Course** (Skill Course, Dec 2025) · **SQL Guided Path** (Code360 by Coding Ninjas, Oct 2025).
+- **Hackathons** — Participated in **Smart India Hackathon (SIH)** and **DYPDPU Hackathon 1.0** (36-hour inter-college hackathon).
+
+---
+
+## `GITHUB OVERVIEW`
 
 <div align="center">
-  <img src="./assets/tech-matrix.svg" alt="Technical Skills Bento Matrix" width="100%" />
+  <img src="./assets/engineering-metrics.svg" width="100%" alt="GitHub overview and stack breakdown"/>
 </div>
 
-<br />
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-<br />
+---
 
-## `03 //` Experience, Education & Credentials
+## `CONNECT`
 
-### 💼 Experience
-| Role | Organization | Timeline | Impact |
-| :--- | :--- | :---: | :--- |
-| **Trainee Intern — Data Analytics** | Cybersecurity Umbrella, Surat, Gujarat | Jun 2026 – Jul 2026 | Cleaned & validated structured datasets (`Python`, `Pandas`, `Excel`), analyzed trends & patterns, and built analytical reports and visualizations for decision-making. |
+Open to **Applied AI / Gen AI internships**, full-time roles, and collaborating on interesting builds.
 
-### 🎓 Education
-| Degree | Institution | Timeline | Score |
-| :--- | :--- | :---: | :---: |
-| **B.E. in Computer Engineering** | Shroff S. R. Rotary Institute of Sustainable Technology | 2023 – 2027 *(Expected)* | **9.38 / 10.00 CGPA** |
-
-### 🏆 Certifications & Hackathons
-| Credential | Issuer / Event | Date |
-| :--- | :--- | :---: |
-| **AI Fluency: Framework & Foundations** | Anthropic | Mar 2026 |
-| **Python for Data Science (Elite)** | NPTEL, IIT Madras | Feb 2026 |
-| **Basics of Data Analytics** | Physics Wallah & Microsoft | Apr 2026 |
-| **Power BI Micro Course** | Skill Course | Dec 2025 |
-| **SQL Guided Path** | Code360 by Coding Ninjas | Oct 2025 |
-| **Smart India Hackathon (SIH)** | National-level team problem-solving initiative | Participant |
-| **DYPDPU Hackathon 1.0** | 36-hour inter-college rapid prototyping hackathon | Participant |
-
-<br />
-<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
-<br />
-
-## `04 //` Engineering Telemetry
+<p align="center">
+  <a href="https://www.linkedin.com/in/manthankadhare/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-4F46E5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;<a href="mailto:manthankadhare@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-4F46E5?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;<a href="https://instagram.com/onlythemanthan"><img src="https://img.shields.io/badge/Instagram-1E2949?style=flat-square&logo=instagram&logoColor=A5B4FC" alt="Instagram"/></a>
+</p>
 
 <div align="center">
-  <img src="./assets/engineering-metrics.svg" alt="Engineering Telemetry Dashboard" width="100%" />
-</div>
 
-<br />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=115&section=footer&color=0:312E81,50:1A1F4D,100:0A0F1E" width="100%" alt="Footer banner"/>
 
-## `05 //` Connect & Collaborate
+<sub>Build practical AI. Test what matters. Ship cleanly.</sub>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/manthankadhare/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:manthankadhare@gmail.com"><img src="https://img.shields.io/badge/Gmail-manthankadhare%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" /></a>&nbsp;<a href="https://instagram.com/onlythemanthan"><img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>&nbsp;<a href="https://facebook.com/onlythemanthan"><img src="https://img.shields.io/badge/Facebook-0F172A?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook" /></a>
-</div>
-
-<br />
-
-<!-- CLOSING WAVE BANNER -->
-<div align="center">
-  <img src="./assets/footer-wave.svg" alt="Footer Banner" width="100%" />
 </div>
